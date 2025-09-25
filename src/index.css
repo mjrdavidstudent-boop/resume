@@ -1,0 +1,8 @@
+body {
+  margin: 0;
+  background: #f4f5f6;
+  font-family: century gothic, sans-serif;
+  color: #222;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
